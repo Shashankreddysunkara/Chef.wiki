@@ -304,3 +304,15 @@ We call this process provisioning a new node. Now, nodes can be created in many 
 
 Knife: A command line tool that provides an interface between a local chef-repo and the chef server.
 
+knife --help
+
+knife client --help
+
+From chef-repo directory, run
+knife client list
+
+knife cookbook list
+
+knife cookbook upload apache
+
+See you later
